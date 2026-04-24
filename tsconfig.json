@@ -1,16 +1,23 @@
 {
-    "compileOnSave": true,
-    "compilerOptions": {
-        "newLine": "LF",
-        "target": "es2018",
-        "module": "commonjs",
-        "lib": ["es2020", "DOM"],
-        "declaration": false,
-        "removeComments": true,
-        "preserveConstEnums": true,
-        "sourceMap": false,
-        "strict": true,
-        "esModuleInterop": true
+  "compilerOptions": {
+    "target": "es5",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "paths": {
+      "@/*": ["./*"]
     },
-    "files": []
+    "types": ["@cloudflare/workers-types"]
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules", "worker/**/*.ts"]
 }
